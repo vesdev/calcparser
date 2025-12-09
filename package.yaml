@@ -1,0 +1,13 @@
+name: calcparser
+version: 0.1.0.0
+
+dependencies:
+- base >= 4.7 && < 5
+- megaparsec
+- text
+- parser-combinators
+
+executables:
+  calcparser:
+    main: Main.hs
+    source-dirs: app
